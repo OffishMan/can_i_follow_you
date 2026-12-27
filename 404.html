@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Страница не найдена — «Можно я с тобой?»</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#FAF3E9">
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <style>
+    .nf { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px 0; position: relative; overflow: hidden; }
+    .nf__box { position: relative; z-index: 1; max-width: 620px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .nf__logo { width: 104px; height: 104px; border-radius: 50%; margin-bottom: 22px; box-shadow: 0 20px 40px -20px rgba(74, 55, 44, .5); }
+    .nf__code { margin: 10px 0 4px; font-family: var(--font-display); font-weight: 600; font-size: clamp(5rem, 16vw, 8.5rem); line-height: .9; letter-spacing: -.02em;
+      background: linear-gradient(100deg, #BE955E 0%, #9A7440 45%, #CFA972 70%, #A17A45 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+    .nf__title { margin: 8px 0 12px; font-family: var(--font-display); font-weight: 600; font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.1; color: var(--cocoa); }
+    .nf__text { margin: 0 0 28px; color: var(--muted); line-height: 1.65; }
+    .nf__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .nf__deco { position: absolute; width: 520px; height: 520px; border: 1.5px solid rgba(169, 131, 78, .25); transform: rotate(22deg); pointer-events: none; }
+    .nf__deco--l { left: -230px; bottom: -220px; }
+    .nf__deco--r { right: -250px; top: -220px; }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <span class="nf__deco nf__deco--l" aria-hidden="true"></span>
+    <span class="nf__deco nf__deco--r" aria-hidden="true"></span>
+    <div class="container nf__box">
+      <img class="nf__logo" src="/assets/img/logo.jpg" alt="Логотип салона «Можно я с тобой?»" width="104" height="104">
+      <p class="eyebrow eyebrow--center">Ошибочка вышла</p>
+      <div class="nf__code" aria-hidden="true">404</div>
+      <h1 class="nf__title">Такой страницы нет</h1>
+      <p class="nf__text">Возможно, ссылка устарела или в адресе опечатка. Но мы всё равно вам рады — возвращайтесь на главную или сразу записывайтесь.</p>
+      <div class="nf__actions">
+        <a class="btn btn--gold" href="/">На главную <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <a class="btn btn--ghost" href="https://n2520918.yclients.com" target="_blank" rel="noopener noreferrer">Записаться онлайн</a>
+      </div>
+    </div>
+  </main>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  </svg>
+</body>
+</html>
