@@ -526,15 +526,54 @@ section[id], #top { scroll-margin-top: calc(var(--header-h) + 12px); }
 }
 .service__link .icon { width: 18px; height: 18px; }
 .service__link:hover { gap: 12px; color: var(--gold-dark); }
+
+/* Карточка «Парикмахерские услуги» с фото — на всю ширину */
+.service__photo {
+  position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden;
+  border-radius: 18px; background: #F3E4D7; border: 1px solid rgba(169, 131, 78, .14);
+}
+.service__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
+.card:hover .service__photo img { transform: scale(1.04); }
+.service--featured {
+  grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  column-gap: 30px; align-items: center; padding-top: 26px; padding-bottom: 26px;
+}
+.service--featured .service__photo { grid-column: 1; grid-row: 1 / span 4; }
+.service--featured .card__icon { grid-column: 2; grid-row: 1; margin-bottom: 0; }
+.service--featured .card__title { grid-column: 2; grid-row: 2; padding-right: 44px; margin: 14px 0 8px; }
+.service--featured .card__text { grid-column: 2; grid-row: 3; max-width: 640px; }
+.service--featured .service__foot { grid-column: 2; grid-row: 4; margin-top: 0; padding-top: 18px; justify-content: flex-start; gap: 10px 26px; }
+/* Широкие карточки в нижнем ряду */
+.service--wide {
+  grid-column: span 3; display: grid; grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 18px; align-items: start; padding-top: 30px;
+}
+.service--wide .card__icon { grid-column: 1; grid-row: 1 / span 2; margin-bottom: 0; }
+.service--wide .card__title { grid-column: 2; grid-row: 1; padding-right: 40px; margin-bottom: 8px; }
+.service--wide .card__text { grid-column: 2; grid-row: 2; }
+.service--wide .service__foot { grid-column: 1 / -1; grid-row: 3; margin-top: 20px; padding-top: 0; }
+
 .services__note { margin: 30px auto 0; text-align: center; font-size: .95rem; color: var(--muted); }
 .services__note a { color: var(--gold); font-weight: 700; text-decoration: underline; text-decoration-color: rgba(169, 131, 78, .45); text-underline-offset: 4px; transition: color .25s ease; }
 .services__note a:hover { color: var(--gold-dark); }
 @media (max-width: 1000px) {
   .services__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .service { grid-column: auto; }
+  .service--featured { grid-column: 1 / -1; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); column-gap: 24px; }
 }
 @media (max-width: 640px) {
   .services__grid { grid-template-columns: 1fr; }
+  .service--featured { grid-template-columns: 1fr; padding-top: 22px; padding-bottom: 24px; }
+  .service--featured .service__photo { grid-column: 1; grid-row: 1; margin-bottom: 20px; }
+  .service--featured .card__icon { grid-column: 1; grid-row: 2; }
+  .service--featured .card__title { grid-column: 1; grid-row: 3; padding-right: 0; }
+  .service--featured .card__text { grid-column: 1; grid-row: 4; }
+  .service--featured .service__foot { grid-column: 1; grid-row: 5; }
+  .service--featured .service__num {
+    top: 34px; right: 36px; display: grid; place-items: center; width: 38px; height: 38px;
+    border-radius: 50%; background: rgba(255, 251, 246, .92); border: 1px solid rgba(169, 131, 78, .25);
+    font-size: 1rem; letter-spacing: 0; color: var(--gold-dark);
+  }
 }
 
 /* ==========================================================================
